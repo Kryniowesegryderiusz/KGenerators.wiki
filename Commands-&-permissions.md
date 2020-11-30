@@ -8,7 +8,7 @@
 | Crafting generator  | `kgenerators.craft.<generator_ID>` |
 | Custom overall place limit  | `kgenerators.overallplacelimit.<limit>` |
 | Custom per generator place limit  | `kgenerators.placelimit.<generator_ID>.<limit>` |
-| Bypass overall place limit  | `kgenerators.overallplacelimit.<limit>` |
-| Bypass generator place limit  | `kgenerators.placelimit.<generator_ID>.<limit>` |
+| Bypass overall place limit  | `kgenerators.overallplacelimit.bypass` |
+| Bypass generator place limit  | `kgenerators.placelimit.<generator_ID>.bypass` |
 | Bypass generator only-owner checks  | `kgenerators.bypass.onlyowner` |
 | Bypass worldguard pick-up protection  | `kgenerators.bypass.worldgurd` |
