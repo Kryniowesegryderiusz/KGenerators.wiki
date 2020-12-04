@@ -12,7 +12,7 @@
 | Bypass overall place limit  | `kgenerators.overallplacelimit.bypass` |
 | Bypass generator place limit  | `kgenerators.placelimit.<generator_ID>.bypass` |
 | Bypass generator only-owner checks  | `kgenerators.bypass.onlyownerchecks` |
-| Bypass worldguard pick-up protection  | `kgenerators.bypass.worldgurd` |
+| Bypass worldguard pick-up protection  | `kgenerators.bypass.worldguard` |
 
 **Parameters:**
 * <> - needed
