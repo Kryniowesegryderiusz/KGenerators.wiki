@@ -1,6 +1,6 @@
 ## What does it mean that some option is set somehow _by default_?
 
-KGenerators config includes a lot of **optional** features, that you dont have to set to not mess your config with unused features.
+KGenerators config includes a lot of **optional** features, that you dont have to set to not mess your config with unused ones.
 
 You can delete *Optional* options and they will automatically be set to their default values, so you dont have to bother.
 
