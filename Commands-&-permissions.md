@@ -18,11 +18,12 @@
 | Bypass worldguard flags  | `kgenerators.bypass.worldguard` | Permission for overriding all WorldGuard restrictions*** |
 
 Legend
-* - To make these work you have to enable it in `config.yml`
 
-** - Options specific for PerPlayerGenerators (also requires enabling) More informations about PPG [here](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/Per-Player-Generators).
+`*` - To make these work you have to enable it in `config.yml`
 
-*** - Because of flags enabling requirement to use WorldGuard you also have to enable it in `config.yml`. More informations about WorldGuard [here](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/WorldGuard-flags).
+`**` - Options specific for PerPlayerGenerators (also requires enabling) More informations about PPG [here](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/Per-Player-Generators).
+
+`***` - Because of flags enabling requirement to use WorldGuard you also have to enable it in `config.yml`. More informations about WorldGuard [here](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/WorldGuard-flags).
 
 **Parameters:**
 * <> - needed
