@@ -1,3 +1,13 @@
+## WorldGuard flags require enabling in config.yml
+
+Make sure that you enabled flags usage in config.yml
+
+```
+settings:
+  #Should world guard checks be enabled? If you are not using them leave as false to improve efficiency.
+  enable-world-guard-flags: false
+```
+
 ## Flag: kgenerators-pick-up
 
 *Default: allow*
