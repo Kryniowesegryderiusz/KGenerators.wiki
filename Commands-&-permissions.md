@@ -10,7 +10,7 @@
 | `/kgenerators reload`  | `kgenerators.reload` | Reload config and messages |
 | Crafting generator  | `kgenerators.craft.<generator_ID>` | Permission for crafting generator |
 | Mining generator | `kgenerators.mine.<generator_ID>`| Permission for mining generator`*` |
-| Custom overall place limit  | `kgenerators.overallplacelimit.<limit>` | Permission for increasing global place limit`*` |
+| Custom overall place limit  | `kgenerators.overallplacelimit.<limit>` | Permission for increasing global place limit`**` |
 | Custom per generator place limit  | `kgenerators.placelimit.<generator_ID>.<limit>` | Permission for increasing generator place limit`**` |
 | Bypass overall place limit  | `kgenerators.overallplacelimit.bypass` | Permission for overriding global place limit`**` |
 | Bypass generator place limit  | `kgenerators.placelimit.<generator_ID>.bypass` | Permission for overriding generator place limit.`**` |
