@@ -9,7 +9,7 @@ Right now, when API is in aplha stage there isnt any other possibility of adding
 
 ## Methods
 **To start import class `me.kryniowesegryderiusz.kgenerators.api.KGeneratorsAPI`**
-All methods are KGeneratorsAPI#method()
+<br>All methods are `KGeneratorsAPI#method()`
 
 `boolean isGenerator(Location location)` - determines if there is generator in location
 <br>`@Nullable GeneratorInfo getGeneratorInfo(Location location)` - gets a lot of infrormation about generator in location or returns null if there is no generator
