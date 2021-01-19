@@ -5,4 +5,5 @@
     * [**Per Player Generators**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/Per-Player-Generators)
     * [**WorldGuard flags**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/WorldGuard-flags)
     * [**Configuration files**](https://github.com/Kryniowesegryderiusz/KGenerators/tree/main/core/src/main/resources)
+* [**Developers API**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/Developers-API)
 
