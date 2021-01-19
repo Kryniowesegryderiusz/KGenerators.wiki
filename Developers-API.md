@@ -1,5 +1,5 @@
 ## Important informations
-Developer API is included only since v4.0.0! v4 series isn't released yet, so if you want to use it contact us on Discord!
+**Developer API is included only since v4.0.0! v4 series isn't released yet, so if you want to use it contact us on Discord!**
 
 ## Loading dependency
 Right now, when API is in aplha stage there isnt any other possibility of adding dependency than using KGenerators jar file
