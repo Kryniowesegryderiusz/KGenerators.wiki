@@ -22,6 +22,7 @@ When set to *allow* players will only be able to dig generators in the area. The
 
 ## Public generators
 If you want to create public generators make sure, that you:
+* enabled WorldGuard flags in KGenerators config.yml
 * made region with higher priority than others **or** set child region
 * set _kgenerators-pick-up_ to _deny_
 * set _kgenerators-only-gen-break_ to _allow_
