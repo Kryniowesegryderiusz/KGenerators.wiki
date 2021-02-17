@@ -45,7 +45,9 @@ settings:
     overall-place-limit: 10
 ```
 Global settings includes `overall-place-limit` that limits all player's placed generators.
+
 `-1` option disables limit.
+
 It's set to `-1` by default.
 
 ## Overriding limits by permissions
