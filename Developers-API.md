@@ -22,6 +22,6 @@ Right now, when API is in aplha stage there isnt any other possibility of adding
 <br>`Settings getGlobalSettings()` - get global settings
 
 ## Usable classes
-Generator - all generator info and functions
-<br>GeneratorLocation - generator info related to location
-<br>Upgrade - generator upgrade info
+`Generator` - all generator info and functions
+<br>`GeneratorLocation` - generator info related to location
+<br>`Upgrade` - generator upgrade info
