@@ -6,7 +6,7 @@ Right now, when API is in aplha stage there isnt any other possibility of adding
 
 ## Events
 `PreBlockGenerationEvent` - cancellable event that fires when generating function is fired
-`PostBlockGenerationEvent` - event that fires after generation, for monitoring reasons
+<br>`PostBlockGenerationEvent` - event that fires after generation, for monitoring reasons
 
 ## Notable methods
 **To start import class `me.kryniowesegryderiusz.kgenerators.api.KGeneratorsAPI`**
@@ -23,5 +23,5 @@ Right now, when API is in aplha stage there isnt any other possibility of adding
 
 ## Usable classes
 Generator - all generator info and functions
-GeneratorLocation - generator info related to location
-Upgrade - generator upgrade info
+<br>GeneratorLocation - generator info related to location
+<br>Upgrade - generator upgrade info
