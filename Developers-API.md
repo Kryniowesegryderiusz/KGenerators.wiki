@@ -5,17 +5,23 @@
 Right now, when API is in aplha stage there isnt any other possibility of adding dependency than using KGenerators jar file
 
 ## Events
-`BlockGenerationEvent` - cancellable event that fires right before block appears in world
+`PreBlockGenerationEvent` - cancellable event that fires when generating function is fired
+`PostBlockGenerationEvent` - event that fires after generation, for monitoring reasons
 
-## Methods
+## Notable methods
 **To start import class `me.kryniowesegryderiusz.kgenerators.api.KGeneratorsAPI`**
 <br>All methods are `KGeneratorsAPI#method()`
 
-`boolean isGenerator(Location location)` - determines if there is generator in location
-<br>`@Nullable GeneratorInfo getGeneratorInfo(Location location)` - gets a lot of infrormation about generator in location or returns null if there is no generator
-<br>`void placeGenerator(String id, Location location)`
-<br>`void placeGenerator(String id, Location location, @Nullable Player owner)` - places generator and generates block with all required checks
+<br>`@Nullable GeneratorLocation getGeneratorLocation(Location location)` - returns GeneratorLocation
+<br>`void placeGenerator(String id, Location location)` - places generator and generates block with all required checks
+<br>`void placeGenerator(String id, Location location, @Nullable Player owner)`
 <br>`void removeGenerator(Location location, boolean drop)` - removes generator with all required checks
 <br>`regenerateNow(Location location)` - regenerates generator block immediately
 <br>`regenerateSchedule(Location location)` - regenerates generator block after delay
+<br>`Upgrade getUpgrade(String generatorId)` - get generator upgrade
 <br>`Settings getGlobalSettings()` - get global settings
+
+## Usable classes
+Generator - all generator info and functions
+GeneratorLocation - generator info related to location
+Upgrade - generator upgrade info
