@@ -1,8 +1,5 @@
-## Important informations
-**Developer API is included only since v4.0.0! v4 series isn't fully released yet, so if you want to use it download it from our discord!**
-
 ## Loading dependency
-Right now, when API is in aplha stage there isnt any other possibility of adding dependency than using KGenerators jar file
+Right now there isnt any other possibility of adding dependency than using KGenerators jar file
 
 ## Events
 `PreBlockGenerationEvent` - cancellable event that fires when generating function is fired
