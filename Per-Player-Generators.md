@@ -8,23 +8,21 @@ Per player generators is set of features that include:
 * Display of player limits in `/kgenerators check` command
 
 ## Enabling per player generators in config
-To use all of these you have to set this option in [config.yml](https://github.com/Kryniowesegryderiusz/KGenerators/blob/main/core/src/main/resources/config.yml). Its disabled [by default](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/Configuration-disclaimer). 
+To use all of these you have to set this option in [config.yml](https://github.com/Kryniowesegryderiusz/KGenerators/blob/main/core/src/main/resources/config.yml).
 ```
-settings:
-  per-player-generators:
-    enabled: true
+per-player-generators:
+  enabled: true
 ```
 
 ## Limits
 There are two types of limits: _Overall_ and _Per generator_
-### Per generator limits
+### Per generator limits (generators.yml)
 ```
-generators:
-  generatorID:
-    per-player-generators:
-      place-limit: 5
-      only-owner-pickup: false
-      only-owner-use: false
+generatorID:
+  per-player-generators:
+    place-limit: 5
+    only-owner-pickup: false
+    only-owner-use: false
 ```
 `place-limit` sets limit of generator that type player can place.
 `-1` option disables limit
@@ -37,12 +35,11 @@ It's set to false [by default](https://github.com/Kryniowesegryderiusz/KGenerato
 If its set to true piston wouldn't push generated block.
 Its set to false [by default](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/Configuration-disclaimer)
 
-### Overall limits
+### Overall limits (config.yml)
 ```
-settings:
-  per-player-generators:
-    enabled: true
-    overall-place-limit: 10
+per-player-generators:
+  enabled: true
+  overall-place-limit: 10
 ```
 Global settings includes `overall-place-limit` that limits all player's placed generators.
 
