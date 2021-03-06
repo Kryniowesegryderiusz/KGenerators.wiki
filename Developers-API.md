@@ -1,5 +1,5 @@
 ## Loading dependency
-Right now there isnt any other possibility of adding dependency than using KGenerators jar file
+Right now there isnt any other possibility of adding dependency than using KGenerators v4 jar file
 
 ## Events
 `PreBlockGenerationEvent` - cancellable event that fires when generating function is fired
