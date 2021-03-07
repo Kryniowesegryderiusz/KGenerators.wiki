@@ -8,7 +8,9 @@
 | `/kgenerators check <player>` | `kgenerators.check.others` | Check generators and limits of player |
 | `/kgenerators actions` | `kgenerators.actions` | Check possible actions |
 | `/kgenerators timeleft` | `kgenerators.timeleft` | Check time remaining to regeneration |
-| `/kgenerators chances` | `kgenerators.chances` | Check regeneration chances |
+| `/kgenerators menu` | `kgenerators.menu` | Open generators menu |
+| `/kgenerators menu <player>` | `kgenerators.menu.others` | Open generators menu for player |
+| `/kgenerators menu <player> <chances/recipe/upgrade> <generator_ID>` | `kgenerators.menu.others` | Open specyfic generators menu for player |
 | `/kgenerators upgrade` | `kgenerators.upgrade` | Upgrade generator |
 | `/kgenerators reload`  | `kgenerators.reload` | Reload config and messages |
 | Crafting generator  | `kgenerators.craft.<generator_ID>` | Permission for crafting generator |
