@@ -3,6 +3,7 @@ KGenerators adds a few flags, which help players manage their island.
 You can translate them in your BentoBox lang files.
 
 #Flags
+
 ### Flag: KGENERATORS_USE_FLAG
 
 *Default: Member*
