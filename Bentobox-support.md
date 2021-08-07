@@ -1,6 +1,7 @@
 # Introduction
-KGenerators adds a few flags, which help players manage their island.
-You can translate them in your BentoBox lang files.
+What is included in BentoBox support?
+* KGenerators adds a few flags, which help players manage their island. You can translate them in your BentoBox lang files.
+* All generators are beeing removed on island deletion
 
 # Flags
 
