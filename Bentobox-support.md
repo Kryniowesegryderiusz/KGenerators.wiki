@@ -23,6 +23,6 @@ Determines if players could pick up generators.
 
 Determines if players could open generator's menus.
 
-# Language files
+### Flags language files
 BentoBox flags related language default files are located in `plugins/BentoBox/locales/BentoBox/en-US.yml`
 There you'll find also KGenerators settings
