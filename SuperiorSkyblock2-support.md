@@ -26,6 +26,7 @@ Determines if players could open generator's menus.
 
 ### Flags language files
 You'll probably have to manually add these flags to *SuperiorSkyblock2/menus/permission.yml*
+
 Make sure that you **type them in lowercase**
 It should look similar to that:
 ```
