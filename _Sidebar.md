@@ -1,7 +1,6 @@
 * [**Home**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki)
 * [**Commands & Permissions**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/Commands-&-permissions)
-* **Configuration**
-    * [**Configuration files**](https://github.com/Kryniowesegryderiusz/KGenerators/tree/main/core/src/main/resources)
+* [**Configuration files**](https://github.com/Kryniowesegryderiusz/KGenerators/tree/main/core/src/main/resources)
 * **Other plugins support**
     * [**Bentobox**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/Bentobox-support)
     * [**IridiumSkyblock**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/IridiumSkyblock-support)
