@@ -2,7 +2,7 @@
 | ------------- | ------------- |------------- |
 | `/kgenerators`  | `kgenerators.commands` | List all commands you have access to |
 | `/kgenerators list`  | `kgenerators.list` | List all generators |
-| `/kgenerators give <player> <generator_ID>`  | `kgenerators.give` | Give generator to player |
+| `/kgenerators give <player> <generator_ID> [amount]`  | `kgenerators.give` | Give generator to player |
 | `/kgenerators getall`  | `kgenerators.getall` | Get all generators |
 | `/kgenerators limits`  | `kgenerators.check` | Check your limits |
 | `/kgenerators actions` | `kgenerators.actions` | Check possible actions |
