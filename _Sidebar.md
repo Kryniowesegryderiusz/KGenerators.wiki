@@ -8,5 +8,7 @@
 * **Other plugins support**
     * [**WorldGuard**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/WorldGuard-support)
     * [**Bentobox**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/Bentobox-support)
+    * [**Bentobox**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/Bentobox-support)
+    * [**Bentobox**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/Bentobox-support)
 * [**Developers API**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/Developers-API)
 
