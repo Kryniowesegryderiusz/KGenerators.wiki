@@ -28,6 +28,7 @@ Determines if players could open generator's menus.
 You'll probably have to manually add these flags to *SuperiorSkyblock2/menus/permission.yml*
 
 Make sure that you **type them in lowercase**
+
 It should look similar to that:
 ```
   kgenerators_use_flag:
