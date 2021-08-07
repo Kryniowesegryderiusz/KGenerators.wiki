@@ -49,7 +49,7 @@ It should look similar to that:
       name: '&6Generators usage'
       type: STONE
       lore:
-        - '&7Access to breed animals inside the island.'
+        - '&7Access to using generators inside the island.'
         - '&7Role: &e{}&7.'
         - ''
         - '{0}'
