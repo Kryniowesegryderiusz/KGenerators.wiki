@@ -1,16 +1,20 @@
-## Flag: KGENERATORS_USE_FLAG
+# Introduction
+KGenerators adds a few flags, which help players manage their island.
+You can translate them in your BentoBox lang files.
+
+### Flag: KGENERATORS_USE_FLAG
 
 *Default: Member*
 
 Determines if players could mine generators.
 
-## Flag: KGENERATORS_PICKUP_FLAG
+### Flag: KGENERATORS_PICKUP_FLAG
 
 *Default: Member*
 
 Determines if players could pick up generators.
 
-## Flag: KGENERATORS_OPEN_MENU_FLAG
+### Flag: KGENERATORS_OPEN_MENU_FLAG
 
 *Default: Member*
 
