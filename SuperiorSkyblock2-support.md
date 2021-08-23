@@ -5,27 +5,27 @@ What is included in SuperiorSkyblock2 support?
 * KGenerators adds a few flags, which help players manage their island. You can translate them in your SuperiorSkyblock2 lang files.
 * SuperiorSkyblock2 block stacker cant stack generators
 
-# Flags
+# Permissions
 
-### Flag: kgenerators_use_flag
+### Permission: kgenerators_use_flag
 
 *Default: Member*
 
 Determines if players could mine generators.
 
-### Flag: kgenerators_pickup_flag
+### Permission: kgenerators_pickup_flag
 
 *Default: Member*
 
 Determines if players could pick up generators.
 
-### Flag: kgenerators_open_menu_flag
+### Permission: kgenerators_open_menu_flag
 
 *Default: Member*
 
 Determines if players could open generator's menus.
 
-### Flags language files
+### Permissions language files
 You'll probably have to manually add these flags to *SuperiorSkyblock2/menus/permission.yml*
 
 Make sure that you **type them in lowercase**
