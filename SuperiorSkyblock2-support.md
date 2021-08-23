@@ -26,7 +26,7 @@ Determines if players could pick up generators.
 Determines if players could open generator's menus.
 
 ### Permissions language files
-You'll probably have to manually add these flags to *SuperiorSkyblock2/menus/permission.yml*
+You'll have to **manually** add these permissions to *SuperiorSkyblock2/menus/permission.yml*
 
 Make sure that you **type them in lowercase**
 
