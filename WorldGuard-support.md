@@ -12,7 +12,7 @@ When set to *allow* players will only be able to dig generators in the area. The
 
 ## Public generators
 If you want to create public generators make sure, that you:
-* made region with higher priority than others **or** set child region
+* made **separate** region with higher priority than others **or** set child region
 * set _kgenerators-pick-up_ to _deny_
 * set _kgenerators-only-gen-break_ to _allow_
 * also remember to set _block-break_ to _allow_
