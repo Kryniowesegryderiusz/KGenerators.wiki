@@ -8,7 +8,9 @@ When set to *deny* players will not be able to pick up generator, even if *break
 
 *Default: deny*
 
-When set to *allow* players will only be able to dig generators in the area. They wouldn't break any other blocks in region.
+When set to *allow* players will only be able to dig generators in the area. They wouldn't break any other blocks in region. 
+
+**It doesnt override other flags!** If players do not have permission to break blocks in area, they still wont be able to do that!
 
 ## Public generators
 If you want to create public generators make sure, that you:
