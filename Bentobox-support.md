@@ -26,3 +26,6 @@ Determines if players could open generator's menus.
 ### Flags language files
 BentoBox flags related language default files are located in `plugins/BentoBox/locales/BentoBox/en-US.yml`
 There you'll find also KGenerators settings
+
+# Flags configuration
+In main config.yml automagically bentobox configuration section should be generated. There you can set default flags values
