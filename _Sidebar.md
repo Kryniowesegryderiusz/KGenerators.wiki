@@ -7,5 +7,6 @@
     * [**JetsMinions**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/JetsMinions-support)
     * [**SuperiorSkyblock2**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/SuperiorSkyblock2-support)
     * [**WorldGuard**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/WorldGuard-support)
+    * [**Minions-Revamped**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/Minions-Revamped-support)
 * [**Developers API**](https://github.com/Kryniowesegryderiusz/KGenerators/wiki/Developers-API)
 
